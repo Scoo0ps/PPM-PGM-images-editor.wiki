@@ -11,10 +11,7 @@ This project involves creating a command-line application in C that allows users
   - Adjust brightness.
   - Resize and crop images.
   - Apply basic filters (e.g., blur, sharpen, edge detection).
-- **Command-Line Interface**:
-  ```bash
-  ./image_editor -i input.ppm -o output.pgm -invert
-  ```
+
 - Compatible with standard images like **Lenna** like I did and adaptable to any valid PPM or PGM file.
 
 ## Technical Overview
