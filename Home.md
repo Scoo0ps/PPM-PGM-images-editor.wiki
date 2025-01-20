@@ -1,4 +1,4 @@
-# Wiki: PGM and PPM Image File Editor in C
+# PGM and PPM Image File Editor in C
 
 ## Introduction
 This project involves creating a command-line application in C that allows users to modify and manipulate image files in **PGM** (Portable GrayMap) and **PPM** (Portable PixMap) formats.
